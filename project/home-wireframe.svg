@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1240" viewBox="0 0 960 1240" role="img" aria-labelledby="title description">
+  <title id="title">Aunt Dimel desktop home page wireframe</title>
+  <desc id="description">A draw.io-style desktop wireframe showing the header, hero, nutrition benefits, comparison, featured image, and footer.</desc>
+
+  <rect width="960" height="1240" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#2f3a46" stroke="#7b8794" stroke-width="2">
+    <g id="header">
+      <rect x="28" y="28" width="904" height="112" fill="#f8fafc"/>
+      <rect x="48" y="48" width="92" height="72" fill="#ffffff"/>
+      <path d="M48 48l92 72M140 48l-92 72" fill="none" stroke="#aab3bd"/>
+      <text x="158" y="92" stroke="none" font-size="16" font-weight="700">AUNT DIMEL</text>
+
+      <rect x="752" y="44" width="160" height="40" rx="3" fill="#ffffff"/>
+      <text x="832" y="70" text-anchor="middle" stroke="none" font-size="15" font-weight="700">ORDER ONLINE</text>
+
+      <line x1="28" y1="140" x2="932" y2="140"/>
+      <text x="600" y="128" text-anchor="middle" stroke="none" font-size="16">Home</text>
+      <text x="700" y="128" text-anchor="middle" stroke="none" font-size="16">Products</text>
+      <text x="800" y="128" text-anchor="middle" stroke="none" font-size="16">Recipes</text>
+    </g>
+
+    <g id="hero">
+      <rect x="28" y="160" width="904" height="250" fill="#f4f7f9"/>
+      <text x="480" y="220" text-anchor="middle" stroke="none" font-size="24" font-weight="700">MAIN HEADING</text>
+      <rect x="380" y="280" width="200" height="44" rx="3" fill="#64748b"/>
+      <text x="480" y="309" text-anchor="middle" stroke="none" fill="#ffffff" font-size="16" font-weight="700">VIEW PRODUCTS</text>
+      <text x="480" y="350" text-anchor="middle" stroke="none" font-size="14" fill="#66717d">
+        Supporting headline or short description for the product
+      </text>
+    </g>
+
+    <g id="benefits">
+      <rect x="28" y="430" width="904" height="400" fill="#ffffff"/>
+      <text x="480" y="472" text-anchor="middle" stroke="none" font-size="22" font-weight="700">GREEK YOGURT NUTRITION BENEFITS</text>
+
+      <g>
+        <rect x="60" y="510" width="254" height="238" fill="#ffffff"/>
+        <rect x="118" y="530" width="138" height="138" fill="#f8fafc"/>
+        <path d="M118 530l138 138M256 530l-138 138" fill="none" stroke="#aab3bd"/>
+        <text x="187" y="692" text-anchor="middle" stroke="none" font-size="16" font-weight="700">CULTURES</text>
+        <text x="187" y="720" text-anchor="middle" stroke="none" font-size="13" fill="#66717d">Benefit description</text>
+      </g>
+
+      <g>
+        <rect x="353" y="510" width="254" height="238" fill="#ffffff"/>
+        <rect x="411" y="530" width="138" height="138" fill="#f8fafc"/>
+        <path d="M411 530l138 138M549 530l-138 138" fill="none" stroke="#aab3bd"/>
+        <text x="480" y="692" text-anchor="middle" stroke="none" font-size="16" font-weight="700">LACTOSE</text>
+        <text x="480" y="720" text-anchor="middle" stroke="none" font-size="13" fill="#66717d">Benefit description</text>
+      </g>
+
+      <g>
+        <rect x="646" y="510" width="254" height="238" fill="#ffffff"/>
+        <rect x="704" y="530" width="138" height="138" fill="#f8fafc"/>
+        <path d="M704 530l138 138M842 530l-138 138" fill="none" stroke="#aab3bd"/>
+        <text x="773" y="692" text-anchor="middle" stroke="none" font-size="16" font-weight="700">GLUTEN FREE</text>
+        <text x="773" y="720" text-anchor="middle" stroke="none" font-size="13" fill="#66717d">Benefit description</text>
+      </g>
+    </g>
+
+    <g id="comparison">
+      <rect x="28" y="850" width="904" height="220" fill="#ffffff"/>
+      <text x="480" y="892" text-anchor="middle" stroke="none" font-size="22" font-weight="700">GREEK YOGURT VS. REGULAR YOGURT</text>
+      <rect x="60" y="930" width="254" height="100" fill="#f8fafc"/>
+      <rect x="353" y="930" width="254" height="100" fill="#f8fafc"/>
+      <rect x="646" y="930" width="254" height="100" fill="#f8fafc"/>
+      <text x="187" y="978" text-anchor="middle" stroke="none" font-size="14">More protein</text>
+      <text x="480" y="978" text-anchor="middle" stroke="none" font-size="14">Creamier texture</text>
+      <text x="773" y="978" text-anchor="middle" stroke="none" font-size="14">Lower sugar option</text>
+    </g>
+
+    <g id="footer">
+      <rect x="28" y="1090" width="904" height="122" fill="#64748b"/>
+      <text x="58" y="1158" stroke="none" fill="#ffffff" font-size="16" font-weight="700">Aunt Dimel @ 2026</text>
+      <text x="390" y="1158" stroke="none" fill="#ffffff" font-size="16" font-weight="700">Contact Us</text>
+
+      <rect x="700" y="1125" width="62" height="62" fill="#ffffff"/>
+      <rect x="782" y="1125" width="62" height="62" fill="#ffffff"/>
+      <rect x="850" y="1125" width="62" height="62" fill="#ffffff"/>
+      <path d="M700 1125l62 62M762 1125l-62 62M782 1125l62 62M844 1125l-62 62M850 1125l62 62M912 1125l-62 62" fill="none" stroke="#aab3bd"/>
+    </g>
+  </g>
+</svg>
