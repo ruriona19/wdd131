@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1740" viewBox="0 0 390 1740" role="img" aria-labelledby="title description">
+  <title id="title">Aunt Dimel mobile home page wireframe</title>
+  <desc id="description">A mobile layout with a compact header, hero, stacked nutrition benefits, yogurt comparison, featured image, and footer.</desc>
+
+  <rect width="390" height="1740" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#2f3a46" stroke="#7b8794" stroke-width="2">
+    <g id="header">
+      <rect x="16" y="16" width="358" height="132" fill="#f8fafc"/>
+      <rect x="30" y="30" width="58" height="54" fill="#ffffff"/>
+      <path d="M30 30l58 54M88 30L30 84" fill="none" stroke="#aab3bd"/>
+      <text x="100" y="62" stroke="none" font-size="15" font-weight="700">AUNT DIMEL</text>
+      <rect x="298" y="34" width="56" height="42" rx="3" fill="#ffffff"/>
+      <path d="M310 46h32M310 55h32M310 64h32" fill="none" stroke="#2f3a46"/>
+      <text x="195" y="112" text-anchor="middle" stroke="none" font-size="14">Home   Products   Recipes</text>
+      <line x1="16" y1="148" x2="374" y2="148"/>
+    </g>
+
+    <g id="hero">
+      <rect x="16" y="166" width="358" height="290" fill="#f4f7f9"/>
+      <rect x="38" y="184" width="314" height="108" fill="#ffffff"/>
+      <path d="M38 184l314 108M352 184L38 292" fill="none" stroke="#aab3bd"/>
+      <text x="195" y="326" text-anchor="middle" stroke="none" font-size="22" font-weight="700">MAIN HEADING</text>
+      <text x="195" y="352" text-anchor="middle" stroke="none" font-size="13" fill="#66717d">Short product introduction</text>
+      <text x="195" y="371" text-anchor="middle" stroke="none" font-size="13" fill="#66717d">and invitation to explore.</text>
+      <rect x="103" y="393" width="184" height="42" rx="3" fill="#64748b"/>
+      <text x="195" y="419" text-anchor="middle" stroke="none" fill="#ffffff" font-size="15" font-weight="700">VIEW PRODUCTS</text>
+    </g>
+
+    <g id="benefits">
+      <rect x="16" y="474" width="358" height="555" fill="#ffffff"/>
+      <text x="195" y="510" text-anchor="middle" stroke="none" font-size="18" font-weight="700">NUTRITION BENEFITS</text>
+
+      <g>
+        <rect x="32" y="530" width="326" height="84" fill="#f8fafc"/>
+        <rect x="44" y="540" width="64" height="64" fill="#ffffff"/>
+        <path d="M44 540l64 64M108 540l-64 64" fill="none" stroke="#aab3bd"/>
+        <text x="124" y="562" stroke="none" font-size="14" font-weight="700">CULTURES</text>
+        <text x="124" y="584" stroke="none" font-size="12" fill="#66717d">Supports the yogurt-making process.</text>
+      </g>
+
+      <g>
+        <rect x="32" y="624" width="326" height="84" fill="#f8fafc"/>
+        <rect x="44" y="634" width="64" height="64" fill="#ffffff"/>
+        <path d="M44 634l64 64M108 634l-64 64" fill="none" stroke="#aab3bd"/>
+        <text x="124" y="656" stroke="none" font-size="14" font-weight="700">LACTOSE</text>
+        <text x="124" y="678" stroke="none" font-size="12" fill="#66717d">Contains less lactose than regular yogurt.</text>
+      </g>
+
+      <g>
+        <rect x="32" y="718" width="326" height="84" fill="#f8fafc"/>
+        <rect x="44" y="728" width="64" height="64" fill="#ffffff"/>
+        <path d="M44 728l64 64M108 728l-64 64" fill="none" stroke="#aab3bd"/>
+        <text x="124" y="750" stroke="none" font-size="14" font-weight="700">GLUTEN FREE</text>
+        <text x="124" y="772" stroke="none" font-size="12" fill="#66717d">A simple option for gluten-free meals.</text>
+      </g>
+
+      <g>
+        <rect x="32" y="812" width="326" height="84" fill="#f8fafc"/>
+        <rect x="44" y="822" width="64" height="64" fill="#ffffff"/>
+        <path d="M44 822l64 64M108 822l-64 64" fill="none" stroke="#aab3bd"/>
+        <text x="124" y="844" stroke="none" font-size="14" font-weight="700">CALCIUM</text>
+        <text x="124" y="866" stroke="none" font-size="12" fill="#66717d">A source of calcium in every serving.</text>
+      </g>
+
+      <g>
+        <rect x="32" y="906" width="326" height="84" fill="#f8fafc"/>
+        <rect x="44" y="916" width="64" height="64" fill="#ffffff"/>
+        <path d="M44 916l64 64M108 916l-64 64" fill="none" stroke="#aab3bd"/>
+        <text x="124" y="938" stroke="none" font-size="14" font-weight="700">PROTEIN</text>
+        <text x="124" y="960" stroke="none" font-size="12" fill="#66717d">A protein-rich addition to your day.</text>
+      </g>
+    </g>
+
+    <g id="comparison">
+      <rect x="16" y="1046" width="358" height="310" fill="#f4f7f9"/>
+      <text x="195" y="1082" text-anchor="middle" stroke="none" font-size="17" font-weight="700">GREEK YOGURT VS.</text>
+      <text x="195" y="1105" text-anchor="middle" stroke="none" font-size="17" font-weight="700">REGULAR YOGURT</text>
+      <rect x="34" y="1124" width="322" height="58" fill="#ffffff"/>
+      <rect x="34" y="1192" width="322" height="58" fill="#ffffff"/>
+      <rect x="34" y="1260" width="322" height="58" fill="#ffffff"/>
+      <text x="195" y="1159" text-anchor="middle" stroke="none" font-size="14">More protein per serving</text>
+      <text x="195" y="1227" text-anchor="middle" stroke="none" font-size="14">Thicker and creamier texture</text>
+      <text x="195" y="1295" text-anchor="middle" stroke="none" font-size="14">Less sugar in selected flavors</text>
+    </g>
+
+    <g id="featured">
+      <rect x="16" y="1374" width="358" height="188" fill="#ffffff"/>
+      <text x="195" y="1410" text-anchor="middle" stroke="none" font-size="18" font-weight="700">FEATURED RECIPE</text>
+      <rect x="72" y="1430" width="246" height="112" fill="#f8fafc"/>
+      <path d="M72 1430l246 112M318 1430l-246 112" fill="none" stroke="#aab3bd"/>
+    </g>
+
+    <g id="footer">
+      <rect x="16" y="1580" width="358" height="142" fill="#64748b"/>
+      <text x="195" y="1618" text-anchor="middle" stroke="none" fill="#ffffff" font-size="15" font-weight="700">Aunt Dimel @ 2026</text>
+      <text x="195" y="1648" text-anchor="middle" stroke="none" fill="#ffffff" font-size="14">Contact Us</text>
+      <rect x="116" y="1670" width="40" height="36" fill="#ffffff"/>
+      <rect x="175" y="1670" width="40" height="36" fill="#ffffff"/>
+      <rect x="234" y="1670" width="40" height="36" fill="#ffffff"/>
+      <path d="M116 1670l40 36M156 1670l-40 36M175 1670l40 36M215 1670l-40 36M234 1670l40 36M274 1670l-40 36" fill="none" stroke="#aab3bd"/>
+    </g>
+  </g>
+</svg>
