@@ -1,0 +1,148 @@
+:root {
+    --color-primary: #102a43;
+    --color-secondary: #1d4e89;
+    --color-accent: #3b82c4;
+    --color-highlight: #bfdbfe;
+    --color-background: #eaf2fb;
+    --color-card: #f8fbff;
+    --color-text: #102a43;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: Verdana, sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/*----------- HEADER --------------*/
+header {
+    background: var(--color-primary);
+    color: var(--color-card);
+    text-align: center;
+    padding: 0.5rem 2%;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/*----------- MAIN --------------*/
+.wf1 {
+    width: 100%;
+    max-width: 45rem;
+    margin: 1.5rem auto;
+    background-color: var(--color-card);
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+.wf1 fieldset {
+    margin: 2rem 0;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+}
+
+.wf1 legend {
+    color: var(--color-secondary);
+    padding: 0 0.5rem;
+    font-weight: 600;
+}
+
+.wf1 label {
+    display: block;
+    margin-block: 0.75rem;
+    min-height: 44px;
+}
+
+.wf1 label>input[type="text"],
+.wf1 label>input[type="date"],
+.wf1 label>select,
+.wf1 label>textarea {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+}
+
+.wf1 .field-label {
+    color: var(--color-secondary);
+    font-weight: 500;
+}
+
+.wf1 input[type="submit"] {
+    display: block;
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 0.85rem 1.25rem;
+    border: 0;
+    border-radius: 0.5rem;
+    background-color: var(--color-secondary);
+    color: var(--color-background);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.wf1 input[type="submit"]:hover {
+    background-color: var(--color-primary);
+}
+
+.wf1 input[type="submit"]:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
+.wf1 input:not([type="radio"]):not([type="checkbox"]),
+.wf1 select,
+.wf1 textarea {
+    min-height: 44px;
+}
+
+.wf1 input[type="radio"],
+.wf1 input[type="checkbox"] {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.wf1 input:required:not([type="radio"]),
+.wf1 select:required,
+.wf1 textarea:required {
+    border: 2px solid var(--color-accent);
+    border-radius: 0.25rem;
+}
+
+.wf1 input[type="radio"]:required {
+    accent-color: var(--color-secondary);
+}
+
+.wf1 .required-mark {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+/*----------- FOOTER --------------*/
+
+footer {
+    display: block;
+    text-align: center;
+    background: var(--color-primary);
+    color: var(--color-card);
+}
+
+/*----------- REVIEW PAGE --------------*/
+
+.confirmation-card {
+    max-width: 34rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-primary);
+    border-radius: 0.75rem;
+    text-align: center;
+}

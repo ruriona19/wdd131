@@ -1,0 +1,30 @@
+@media screen and (min-width: 64rem) {
+    body {
+        max-width: 80rem;
+        margin: 0 auto;
+    }
+
+    header {
+        padding: 1.25rem 2rem;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    .wf1 {
+        max-width: 52rem;
+        margin: 2rem auto;
+        padding: 2rem;
+    }
+
+    .wf1 fieldset {
+        padding: 1.5rem 2rem;
+    }
+
+    .wf1 input[type="submit"] {
+        width: auto;
+        min-width: 14rem;
+        margin: 2rem auto 0;
+    }
+}
