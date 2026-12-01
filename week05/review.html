@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review Form</title>
+    <meta name="description"
+        content="Confirmation page for product reviews, showing the total reviews completed in this browser and a link to submit another review.">
+    <meta name="author" content="Roberto Uriona">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="icon" href="images/favicon.ico" sizes="any">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/reviewCounter.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Product Review Form</h1>
+    </header>
+
+    <main>
+        <section class="confirmation-card" aria-labelledby="confirmationTitle">
+            <p class="confirmation-label">Submission complete</p>
+            <h2 id="confirmationTitle">Thank you for your feedback!</h2>
+
+            <p class="review-count">
+                Reviews completed on this browser:
+                <strong id="reviewCount" aria-live="polite">0</strong>
+            </p>
+
+            <a class="return-link" href="form.html">Write another review</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Roberto Uriona - Bolivia</p>
+        <p>Last Modification: <span id="lastModified"></span></p>
+    </footer>
+</body>
+
+</html>
