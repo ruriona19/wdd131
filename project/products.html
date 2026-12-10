@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore Aunt Dimel Greek yogurt flavors, including chocolate, coconut, Greek honey, and peanut butter.">
+    <meta name="author" content="Roberto Uriona">
+    <title>Aunt Dimel | Yogurt Flavors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/days-between-visits.js" defer></script>
+    <script src="scripts/products.js" defer></script>
+</head>
+
+<body>
+    <div id="content">
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="Aunt Dimel, inicio">
+                <img src="images/logo.png" alt="" width="64" height="64" loading="lazy">
+                <span class="brand-name">Aunt Dimel</span>
+                <span class="brand-tagline">Greek yogurt</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="menu-open" aria-hidden="true">☰</span>
+                <span class="menu-close" aria-hidden="true">×</span>
+                <span class="visually-hidden">Toggle navigation</span>
+            </button>
+
+            <nav id="primary-nav" aria-label="Navegación principal">
+                <a href="index.html">Home</a>
+                <a href="products.html" aria-current="page">Products</a>
+                <a href="recipes.html">Recipes</a>
+            </nav>
+
+            <a class="header-cta" href="order.html">Order Online</a>
+        </header>
+
+        <main>
+            <section class="products-hero" aria-labelledby="products-title">
+                <img class="products-hero-image" src="images/greek-yogurt-texture.jpg" alt="" loading="lazy">
+                <div class="products-hero-content">
+                    <p class="products-eyebrow">Aunt Dimel Greek yogurt</p>
+                    <h1 id="products-title">Find your favorite flavor</h1>
+                    <p>Explore our creamy Greek yogurt flavors, made for snacks, breakfasts, and recipes.</p>
+                </div>
+            </section>
+
+            <section class="products-catalog">
+                <div class="catalog-heading">
+                    <div>
+                        <p class="products-eyebrow">Our selection</p>
+                        <h2 id="catalog-title">Yogurt flavors</h2>
+                        <a class="products-order-cta" href="order.html">Order Online</a>
+                    </div>
+                </div>
+                <div id="product-list" class="products-grid"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Aunt Dimel &copy; 2026</p>
+            <p class="daysFromLastVisit visit-message" role="status"></p>
+            <div class="social">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <img src="images/social/facebook.svg" alt="" loading="lazy">
+                </a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">
+                    <img src="images/social/twitter-x.svg" alt="" loading="lazy">
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <img src="images/social/instagram.svg" alt="" loading="lazy">
+                </a>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
